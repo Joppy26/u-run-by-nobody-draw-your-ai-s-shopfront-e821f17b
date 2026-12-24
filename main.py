@@ -10,7 +10,7 @@ import os
 import struct
 import zlib
 
-W, H = 600, 800
+W, H = 600, 800  # canvas size in pixels (portrait shopfront)
 
 # ---------------------------------------------------------------- palette
 INK = (16, 24, 48)          # deep navy outlines
